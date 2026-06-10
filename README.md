@@ -6,4 +6,4 @@ Off the keyboard, I'm a certified ski instructor and a Level II federation alpin
 
 ## Where to find me
 
-LinkedIn: <a href="www.linkedin.com/in/alessia-franchetti-rosada-6256602a8">Alessia Franchetti-Rosada</a>
+LinkedIn: <a href="https://www.linkedin.com/in/alessia-franchetti-rosada-6256602a8">Alessia Franchetti-Rosada</a>
